@@ -2,7 +2,7 @@
 
 <img src="./profile/clawd.svg" width="420" alt="Clawd" />
 
-## Hi, I'm Nagikun0
+## 凪丨なぎ
 
 **Good at nothing 🫠**
 
